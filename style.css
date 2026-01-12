@@ -1,0 +1,174 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  background:#ededed;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(90deg,#ff7a00,#ff9f40);
+  color:white;
+  display:flex;
+  align-items:center;
+  padding:12px 20px;
+  gap:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.25);
+}
+
+
+
+header h1{
+  font-size:18px;
+  margin:0;
+}
+
+header p{
+  font-size:12px;
+  opacity:0.9;
+}
+
+/* DASHBOARD */
+.dashboard{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  padding:15px;
+}
+
+.dash-card{
+  background:white;
+  border-radius:10px;
+  padding:12px;
+  text-align:center;
+  box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+
+.dash-card h3{
+  font-size:13px;
+  color:#555;
+}
+
+.dash-card p{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.total{border-top:4px solid black;}
+.ontrack{border-top:4px solid green;}
+.near{border-top:4px solid orange;}
+.expired{border-top:4px solid red;}
+
+/* MAIN LAYOUT */
+.container{
+  display:grid;
+  grid-template-columns:40% 60%;
+  gap:15px;
+  padding:15px;
+}
+
+/* FORM – GLASS CARD */
+.form-card{
+  background:rgba(255,255,255,0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius:15px;
+  padding:15px;
+  box-shadow:0 6px 25px rgba(0,0,0,0.25);
+  border:1px solid rgba(255,255,255,0.4);
+}
+
+.form-card h2{
+  text-align:center;
+  margin-bottom:10px;
+  color:#ff7a00;
+}
+
+.form-card input{
+  width:100%;
+  padding:8px;
+  margin:6px 0;
+  border:none;
+  border-radius:6px;
+  outline:none;
+  background:rgba(255,255,255,0.8);
+}
+
+.form-card button{
+  width:100%;
+  margin-top:10px;
+  padding:9px;
+  background:#ff7a00;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.form-card button:hover{
+  background:#e96a00;
+}
+
+/* PROJECT LIST */
+.project-list{
+  background:white;
+  border-radius:12px;
+  padding:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.project-card{
+  background:#f7f7f7;
+  padding:10px;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+.project-card button{
+  padding:6px 10px;
+  border:none;
+  border-radius:5px;
+  background:#444;
+  color:white;
+  cursor:pointer;
+}
+
+footer{
+  margin-top:20px;
+  background:#1e1e1e;
+  color:white;
+  padding:15px 20px;
+}
+
+.footer-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.footer-content h4{
+  margin:0;
+  color:#ff7a00;
+}
+
+.footer-content p{
+  margin:2px 0;
+  font-size:13px;
+  color:#ccc;
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+  .footer-content{
+    flex-direction:column;
+    text-align:center;
+    gap:8px;
+  }
+}
